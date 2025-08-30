@@ -62,7 +62,7 @@ export const ContactForm = () => {
                     type="tel"
                     value={formData.phone}
                     onChange={(e) => setFormData({...formData, phone: e.target.value})}
-                    placeholder="+91 98765 43210"
+                    placeholder="+91 8340177006"
                     required
                   />
                 </div>
@@ -120,7 +120,7 @@ export const ContactForm = () => {
                 <div className="flex items-center gap-3">
                   <Phone className="h-5 w-5 text-primary" />
                   <div>
-                    <div className="font-medium">+91 98765 43210</div>
+                    <div className="font-medium">+91 8340177006</div>
                     <div className="text-sm text-muted-foreground">24/7 Available</div>
                   </div>
                 </div>
@@ -128,7 +128,7 @@ export const ContactForm = () => {
                 <div className="flex items-center gap-3">
                   <Mail className="h-5 w-5 text-primary" />
                   <div>
-                    <div className="font-medium">panditji.lic@gmail.com</div>
+                    <div className="font-medium">awadhkishor.tiwari@gmail.com</div>
                     <div className="text-sm text-muted-foreground">Email Support</div>
                   </div>
                 </div>
@@ -136,8 +136,8 @@ export const ContactForm = () => {
                 <div className="flex items-center gap-3">
                   <MapPin className="h-5 w-5 text-primary" />
                   <div>
-                    <div className="font-medium">Patna, Bihar 800001</div>
-                    <div className="text-sm text-muted-foreground">Serving all districts of Bihar</div>
+                    <div className="font-medium">ग्राम मकसूदपुर, ससमुसा, गोपालगंज (बिहार)</div>
+                    <div className="text-sm text-muted-foreground">200 किमी तक सेवा उपलब्ध</div>
                   </div>
                 </div>
                 
@@ -157,9 +157,13 @@ export const ContactForm = () => {
                 अगर आपको तत्काल सेवा की आवश्यकता है तो कॉल करें:
               </p>
               <div className="space-y-3">
-                <Button variant="outline" className="w-full border-secondary text-secondary hover:bg-secondary hover:text-secondary-foreground">
+                <Button 
+                  variant="outline" 
+                  className="w-full border-secondary text-secondary hover:bg-secondary hover:text-secondary-foreground"
+                  onClick={() => window.location.href = 'tel:+918340177006'}
+                >
                   <Phone className="h-4 w-4 mr-2" />
-                  Emergency: +91 87654 32109
+                  तुरंत कॉल करें: +91 8340177006
                 </Button>
                 <div className="text-sm text-center text-muted-foreground">
                   विवाह, अंतिम संस्कार, और अन्य आपातकालीन सेवाओं के लिए
@@ -170,14 +174,14 @@ export const ContactForm = () => {
             <Card className="p-6">
               <h3 className="text-xl font-bold mb-4">Service Areas</h3>
               <div className="grid grid-cols-2 gap-2 text-sm">
-                <div>• Patna</div>
-                <div>• Gaya</div>
-                <div>• Bhagalpur</div>
-                <div>• Muzaffarpur</div>
-                <div>• Purnia</div>
-                <div>• Darbhanga</div>
-                <div>• Begusarai</div>
-                <div>• Saharsa</div>
+                <div>• गोपालगंज (Gopalganj)</div>
+                <div>• सीवान (Siwan)</div>
+                <div>• छपरा (Chapra)</div>
+                <div>• बेतिया (Bettiah)</div>
+                <div>• मोतिहारी (Motihari)</div>
+                <div>• सारण (Saran)</div>
+                <div>• बगहा (Bagaha)</div>
+                <div>• और आसपास के क्षेत्र</div>
               </div>
               <p className="text-xs text-muted-foreground mt-3">
                 *Other districts available on request
