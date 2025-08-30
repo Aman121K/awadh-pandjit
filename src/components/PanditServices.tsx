@@ -87,21 +87,34 @@ export const PanditServices = () => {
         <div className="grid lg:grid-cols-2 gap-12 items-center mb-16">
           <div className="space-y-8">
             <div>
-              <h3 className="text-3xl font-bold mb-4">Traditional Bihar Ceremonies</h3>
-              <p className="text-muted-foreground text-lg leading-relaxed">
-                15+ वर्षों का अनुभव रखने वाले पंडित जी से करवाएं अपने सभी धार्मिक कार्य। 
-                बिहार की संस्कृति और परंपरा के अनुसार संपूर्ण विधि-विधान।
+              <h3 className="text-3xl font-bold mb-4">पंडित अवध किशोर तिवारी</h3>
+              <p className="text-muted-foreground text-lg leading-relaxed mb-4">
+                10+ वर्षों का अनुभव रखने वाले पंडित जी से करवाएं अपने सभी धार्मिक कार्य। 
+                वाराणसी से संस्कृत की शिक्षा प्राप्त, बिहार की संस्कृति और परंपरा के अनुसार संपूर्ण विधि-विधान।
               </p>
+              <div className="bg-secondary/5 p-4 rounded-lg border border-secondary/20">
+                <h4 className="font-semibold text-secondary mb-2">शिक्षा व योग्यता:</h4>
+                <p className="text-sm text-muted-foreground">वाराणसी से संस्कृत की शिक्षा प्राप्त</p>
+                <p className="text-sm text-muted-foreground">गोपालगंज-सीवान क्षेत्र में 200 किमी तक सेवा</p>
+              </div>
             </div>
 
             <div className="grid grid-cols-2 gap-4">
-              <div className="text-center p-4 bg-secondary/10 rounded-lg">
-                <div className="text-2xl font-bold text-secondary">500+</div>
-                <div className="text-sm text-muted-foreground">Ceremonies Done</div>
+              <div className="text-center p-4 bg-secondary/10 rounded-lg border border-secondary/20 hover:bg-secondary/15 transition-colors">
+                <div className="text-2xl font-bold text-secondary">300+</div>
+                <div className="text-sm text-muted-foreground">संस्कार संपन्न</div>
               </div>
-              <div className="text-center p-4 bg-secondary/10 rounded-lg">
-                <div className="text-2xl font-bold text-secondary">15+</div>
-                <div className="text-sm text-muted-foreground">Years Experience</div>
+              <div className="text-center p-4 bg-secondary/10 rounded-lg border border-secondary/20 hover:bg-secondary/15 transition-colors">
+                <div className="text-2xl font-bold text-secondary">10+</div>
+                <div className="text-sm text-muted-foreground">वर्ष का अनुभव</div>
+              </div>
+              <div className="text-center p-4 bg-accent/10 rounded-lg border border-accent/20 hover:bg-accent/15 transition-colors">
+                <div className="text-2xl font-bold text-accent">200</div>
+                <div className="text-sm text-muted-foreground">किमी सेवा क्षेत्र</div>
+              </div>
+              <div className="text-center p-4 bg-primary/10 rounded-lg border border-primary/20 hover:bg-primary/15 transition-colors">
+                <div className="text-2xl font-bold text-primary">वाराणसी</div>
+                <div className="text-sm text-muted-foreground">संस्कृत शिक्षा</div>
               </div>
             </div>
 

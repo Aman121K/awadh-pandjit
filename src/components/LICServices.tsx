@@ -78,35 +78,54 @@ export const LICServices = () => {
           </div>
           
           <div className="space-y-6">
-            <div className="flex items-center gap-4">
-              <Shield className="h-12 w-12 text-primary" />
-              <div>
-                <h3 className="text-2xl font-semibold">Trusted LIC Agent</h3>
-                <p className="text-muted-foreground">15+ years experience</p>
+            <div>
+              <h3 className="text-3xl font-bold mb-4">LIC एजेंट - अवध किशोर तिवारी</h3>
+              <p className="text-muted-foreground text-lg leading-relaxed mb-4">
+                भारतीय जीवन बीमा निगम के अधिकृत एजेंट से करवाएं अपना बीमा। 
+                3+ वर्षों के अनुभव के साथ गोपालगंज-सीवान क्षेत्र में सभी प्रकार की LIC पॉलिसी और निवेश योजनाओं की संपूर्ण जानकारी।
+              </p>
+              <div className="bg-primary/5 p-4 rounded-lg border border-primary/20">
+                <h4 className="font-semibold text-primary mb-2">विशेषताएं:</h4>
+                <ul className="text-sm text-muted-foreground space-y-1">
+                  <li>• 3+ वर्ष का LIC अनुभव</li>
+                  <li>• गोपालगंज-सीवान क्षेत्र में 200 किमी तक सेवा</li>
+                  <li>• सभी LIC योजनाओं की विशेषज्ञता</li>
+                  <li>• ग्राम मकसूदपुर, ससमुसा स्थित</li>
+                </ul>
               </div>
             </div>
             
-            <div className="flex items-center gap-4">
-              <TrendingUp className="h-12 w-12 text-primary" />
-              <div>
-                <h3 className="text-2xl font-semibold">Best Premium Rates</h3>
-                <p className="text-muted-foreground">Competitive pricing guaranteed</p>
+            <div className="grid grid-cols-2 gap-4">
+              <div className="flex items-center gap-3 p-4 bg-primary/10 rounded-lg border border-primary/20 hover:bg-primary/15 transition-colors">
+                <Shield className="h-8 w-8 text-primary" />
+                <div>
+                  <div className="text-lg font-semibold">3+</div>
+                  <div className="text-xs text-muted-foreground">वर्ष अनुभव</div>
+                </div>
               </div>
-            </div>
-            
-            <div className="flex items-center gap-4">
-              <Heart className="h-12 w-12 text-primary" />
-              <div>
-                <h3 className="text-2xl font-semibold">Family Protection</h3>
-                <p className="text-muted-foreground">Complete financial security</p>
+              
+              <div className="flex items-center gap-3 p-4 bg-secondary/10 rounded-lg border border-secondary/20 hover:bg-secondary/15 transition-colors">
+                <Users className="h-8 w-8 text-secondary" />
+                <div>
+                  <div className="text-lg font-semibold">200+</div>
+                  <div className="text-xs text-muted-foreground">संतुष्ट ग्राहक</div>
+                </div>
               </div>
-            </div>
-            
-            <div className="flex items-center gap-4">
-              <Users className="h-12 w-12 text-primary" />
-              <div>
-                <h3 className="text-2xl font-semibold">500+ Happy Families</h3>
-                <p className="text-muted-foreground">Serving Bihar communities</p>
+              
+              <div className="flex items-center gap-3 p-4 bg-accent/10 rounded-lg border border-accent/20 hover:bg-accent/15 transition-colors">
+                <TrendingUp className="h-8 w-8 text-accent" />
+                <div>
+                  <div className="text-lg font-semibold">200</div>
+                  <div className="text-xs text-muted-foreground">किमी क्षेत्र</div>
+                </div>
+              </div>
+              
+              <div className="flex items-center gap-3 p-4 bg-primary/10 rounded-lg border border-primary/20 hover:bg-primary/15 transition-colors">
+                <Heart className="h-8 w-8 text-primary" />
+                <div>
+                  <div className="text-lg font-semibold">24/7</div>
+                  <div className="text-xs text-muted-foreground">सेवा उपलब्ध</div>
+                </div>
               </div>
             </div>
           </div>
