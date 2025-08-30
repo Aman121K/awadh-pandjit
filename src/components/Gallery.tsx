@@ -16,6 +16,7 @@ const poojaGallery = [
     description: "गोपालगंज में संपन्न विवाह समारोह",
     category: "wedding",
     location: "गोपालगंज",
+    
     date: "2024-01-15"
   },
   {
